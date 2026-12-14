@@ -1,0 +1,511 @@
+/*
+elemento  (directamente el tipo de elemento)
+. (para clases)
+# (para id)
+evitar "!important" da problemas.
+    cuando se duplican estilos, el ultimo es el que es tomado por sobre escribir los anteriores.
+    pero lo que mas importa es que tan especifico (especificidad) es la descripcion.
+
+*/
+
+* {
+    /*resetear estilos por defecto*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --primary: #3b4550;
+    --primary-dark: #0a3d66;
+    --primary-hover: #0d5ba8;
+    --primary-light: #09f;
+    --text-primary: #ffffff;
+    --text-secondary: #cbd5e1;
+    --border: rgba(255, 255, 255, 0.1);
+    --shadow: rgba(0, 0, 0, 0.3);
+    --input-bg: #1e293b;
+    --hsla-example: hsla(210, 100%, 56%, 1);
+
+    --titulo-principal-bg: #143a58;
+    --background: #142d42;
+    --card-bg: #143a58;
+    --svgcolor: #0a3d66;
+    --fuxiaEstridenteColor: #8044aa;
+    --activoSecundario: #eecc00;
+    --sombraPredeterminada: 3px 5px 10px .5px;
+    /* fuxia estridente
+    --svgcolor: #8044aa;
+    */
+    --button-bg: #1e4a6b;
+    --ftcolor: #d4f0ec;
+    --ftcolor-muted: #8399a8;
+    --ftcolor2: rgb(60, 0, 70);
+
+}
+
+main {
+    flex: 1;
+    /* para que main tome todo el espacio disponible */
+}
+
+/*    serif, sans-serif, 'Times New Roman', 
+    'Helvetica Neue', Georgia, 'Arial';
+*/
+body {
+
+    font-family: sans-serif;
+    min-height: 100vh;
+    /* el total de la altura de la pantalla */
+    background-color: var(--background);
+    color: var(--ftcolor);
+    display: flex;
+    flex-direction: column;
+    line-height: 1.6;
+
+
+
+}
+
+header {
+    border-bottom: 1px solid var(--border);
+    background-color: var(--card-bg);
+    padding: .5rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0.4rem;
+    border-radius: 0.5rem 0.5rem 0.5rem 0.5rem;
+    box-shadow: 0px 5px 5px 0px rgba(0, 0, 0, 0.5);
+
+    nav {
+        display: flex;
+        justify-content: space-between;
+        gap: 2rem;
+        box-shadow: var(--sombraPredeterminada) var(--fuxiaEstridenteColor);
+        display: flex;
+        justify-content: space-between;
+        gap: 3rem;
+        padding: .5rem 1rem;
+        border-bottom: 1px solid var(--border);
+        background-color: var(--card-bg);
+        margin-bottom: 2rem;
+        border-radius: 0.5rem 0.5rem 0.5rem 0.5rem;
+        /*     box-shadow: 0 10px 15px -3px var(--fuxiaEstridenteColor); */
+        box-shadow: var(--sombraPredeterminada) var(--fuxiaEstridenteColor);
+
+    }
+
+    /* Título principal */
+    h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        text-wrap: balance;
+        display: inherit;
+        align-items: center;
+
+        svg {
+            width: 2rem;
+            height: 2rem;
+            color: var(--primary-light);
+        }
+    }
+
+    /* Título principal */
+    h2 {
+        font-size: 1.25rem;
+        font-weight: 700;
+        background-color: var(--titulo-principal-bg);
+    }
+
+    &:last-child {
+        /* que el ultimo hijo de article no tenga bordes*/
+        border-bottom: none;
+    }
+}
+
+
+/* Títulos principales */
+h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    background-color: var(--svgcolor);
+
+}
+
+h1+p {
+    text-wrap: balance;
+    margin: 0 auto;
+}
+
+
+
+section {
+    padding: 0.5rem;
+    margin-bottom: 0.1rem;
+
+    h1 {
+        font-size: xx-large;
+        font-weight: 700;
+        display: grid;
+        margin: auto;
+
+    }
+
+    #semiTitulo {
+        display: grid;
+        margin: 0 auto;
+    }
+
+}
+
+
+
+button {
+    background-color: var(--card-bg);
+    color: var(--ftcolor);
+    border-radius: 2.5rem 0.5rem 1.5rem 0.5rem;
+    padding: 1rem;
+    margin-bottom: 16px;
+    /*     box-shadow: 3px 3px 3px 1px var(--fuxiaEstridenteColor); */
+    box-shadow: var(--sombraPredeterminada) var(--fuxiaEstridenteColor);
+
+    svg {
+        color: var(--ftcolor);
+        width: 24px;
+        height: 24px;
+    }
+
+    &:hover,
+    &:focus {
+        background-color: var(--primary-hover);
+        outline: 2px solid var(--primary-light);
+        outline-offset: 1px;
+    }
+
+    &:active {
+        transform: scale(0.8);
+        background-color: var(--primary-light);
+    }
+
+    &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        pointer-events: none;
+        border-radius: 0rem 1rem 0rem 1rem;
+        box-shadow: 0 0;
+    }
+}
+
+
+form {
+    max-width: 42rem;
+    width: 50%;
+    margin: 0 auto;
+    padding-inline: 1rem;
+
+}
+
+form>div {
+    display: grid;
+    align-items: center;
+    background-color: var(--svgcolor);
+    box-shadow: 0 10px 15px -3px var(--hsla-example);
+    padding: 0.5rem;
+    margin-bottom: 2px;
+    border-radius: 1.5rem;
+}
+
+
+
+
+@media (min-width: 480px) {
+    main>section:nth-child(2) footer {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (width <=740px) {
+    main>section:nth-child(2) footer {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (width > 740px) {
+    main>section:nth-child(2) footer {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+optgroup {
+    background-color: var(--primary-hover);
+    color: white;
+
+}
+
+select {
+    padding: 0.625rem 1.25rem;
+    background-color: #242d3a;
+    border: 0;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    color: #dddddd;
+    cursor: pointer;
+    transition: all 0.2s;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.5rem center;
+    padding-right: 2.5rem;
+
+    &:hover {
+        background-color: var(--primary-hover);
+        color: white;
+    }
+
+    &:focus {
+        outline: 2px solid #1173d4;
+        outline-offset: 2px;
+    }
+}
+
+
+a {
+    justify-content: center;
+    color: var(--ftcolor);
+
+    &:active {
+        background-color: var(--fuxiaEstridenteColor);
+
+    }
+
+    &.is-active {
+        background-color: var(--activoSecundario);
+
+    }
+
+    &:hover {
+        background-color: var(--primary-hover);
+        ;
+    }
+}
+
+
+/* Grid de Features */
+main>section:nth-child(2) footer {
+    display: grid;
+    /* patron sugerido por auto competado, mas profesional, repite una nueva columna o fila 
+cuando tenga espacio suficiente. Esto es útil cuando se ve en dispositivos muy grandes como tv. */
+    /* media quary */
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    /*     grid-template-columns: 1fr; */
+    gap: 1rem;
+}
+
+
+.job-search {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 100%;
+    background-color: var(--card-bg);
+    border-radius: 1.5rem;
+    padding-bottom: 3rem;
+
+    .form {
+        background-color: var(--card-bg);
+        color: var(--ftcolor);
+
+    }
+
+}
+
+
+.jobs-listing {
+    border: 1px solid var(--primary-light);
+    border-radius: 1rem;
+
+    /*     display: grid;
+    align-items: start;
+    text-align: center;
+ */
+
+    grid-template-columns: 1fr 1fr;
+    /* tres columnas de igual tamaño */
+    padding: 2 rem;
+    gap: 0.2rem;
+
+    /*rem relative unidad de medida relativa, padding separacion desde dentro hacia fuera*/
+    margin-bottom: 16px;
+    /*separación desde fuera hacia otro elemento*/
+
+    box-shadow: 1px 2px 3px 0px rgba(0, 0, 0, 0.5);
+    /*sombra negra patron generalmente aceptado, */
+
+    svg {
+        box-align: center;
+        -moz-box-align: center;
+        -webkit-box-align: center;
+        color: var(--primary-light);
+        background: var(--primary-dark);
+        width: 64px;
+        height: 64px;
+        border-radius: 20%;
+        margin: 16px;
+        display: flex;
+        justify-content: center;
+    }
+
+    /*.job-listing-card*/
+    article {
+        background: none;
+        box-shadow: none;
+
+        /*         border-radius: 1.5rem; */
+        border: 1px solid var(--primary-light);
+
+        border-radius: 1rem;
+        border-bottom: 1px solid var(--primary-light);
+        margin: 3pt;
+        padding: 4pt;
+        display: flex;
+        align-items: start;
+        gap: 2rem;
+
+
+        /*separación desde fuera hacia otro elemento*/
+
+        background-color: var(--card-bg);
+
+        .job-listing-card_0 {
+            background: none;
+        }
+
+        &.is-hidden {
+            display: none;
+        }
+
+        &.is-flex {
+            display: flex;
+        }
+
+
+        &:hover {
+            background-color: var(--card-bg);
+        }
+
+        &:last-child {
+            border-bottom: none;
+        }
+
+        h3 {
+            font-weight: 500;
+
+        }
+
+        small {
+            font-size: .875rem;
+            opacity: .75;
+        }
+
+        p {
+            color: var(--ftcolor-muted);
+            text-align: justify;
+            /*     text-wrap: balance; */
+            margin-top: 0.5rem;
+
+        }
+
+    }
+
+}
+
+.buton-apply-job {
+    background-color: var(--card-bg);
+    color: var(--ftcolor);
+    border-radius: 2.5rem 0.5rem 1.5rem 0.5rem;
+    padding: 1rem;
+    margin-bottom: 16px;
+    /*     box-shadow: 3px 3px 3px 1px var(--fuxiaEstridenteColor); */
+    box-shadow: var(--sombraPredeterminada) var(--fuxiaEstridenteColor);
+
+    svg {
+        color: var(--ftcolor);
+        width: 24px;
+        height: 24px;
+    }
+
+    &:hover,
+    &:focus {
+        background-color: var(--primary-hover);
+        outline: 2px solid var(--primary-light);
+        outline-offset: 1px;
+    }
+
+    &:active {
+        transform: scale(0.8);
+        background-color: var(--primary-light);
+    }
+
+    &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        pointer-events: none;
+        border-radius: 0rem 1rem 0rem 1rem;
+        box-shadow: 0 0;
+    }
+
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-block: 2rem;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        text-decoration: none;
+        color: var(--text-muted);
+        border-radius: 0.375rem;
+        transition: all 0.3s;
+
+        &:hover,
+        &:focus {
+            background-color: #fff;
+        }
+
+        &:active {
+            transform: scale(0.9);
+        }
+
+        &.is-active {
+            background-color: var(--primary-light);
+            color: white;
+            pointer-events: none;
+        }
+    }
+}
+
+
+footer {
+    background-color: var(--button-bg);
+    padding: 2 rem;
+    /*rem relative unidad de medida relativa, padding separacion desde dentro hacia fuera */
+    text-align: center;
+
+    svg {
+        color: var(--text-primary);
+        background: var(--primary-light);
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        margin: 16px;
+        display: flex;
+        justify-content: center;
+    }
+}

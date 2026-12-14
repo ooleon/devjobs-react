@@ -1,0 +1,307 @@
+[
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac66",
+        "titulo": "Arquitecto de Software",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "caracas",
+        "descripcion": "🇻🇪️Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimiendos en Java, Kotlin y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "kotlin",
+                "aws",
+                "postgresql"
+            ],
+            "skills": [
+                "comunicacion",
+                "trabajoenequipo",
+                "resoluciondeproblemas",
+                "adaptabilidad",
+                "pensamientocritico",
+                "gestiondeltiempo",
+                "liderazgo"
+            ],
+            "job_type": [
+                "contrato",
+                "temporal"
+            ],
+            "modalidad": "remoto",
+            "nivel": "senior"
+        }
+    },
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac22",
+        "titulo": "Desarrollador Aplicaciones Móbiles",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "monterey",
+        "descripcion": "🇲🇽️Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimiendos en Swift y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "node",
+                "android",
+                "iOS"
+            ],
+            "skills": "pensamientocritico",
+            "job_type": [
+                "tiempocompleto",
+                "tiempoparcial"
+            ],
+            "modalidad": "remoto",
+            "nivel": "mid"
+        }
+    },
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac33",
+        "titulo": "Desarrollador FullStack",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "berlin",
+        "descripcion": "🇩🇪️Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimiendos en react, node, javascript y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "java",
+                "react",
+                "node",
+                "javascript"
+            ],
+            "skills": [
+                "trabajoenequipo",
+                "resoluciondeproblemas",
+                "pensamientocritico",
+                "gestiondeltiempo"
+            ],
+            "job_type": [
+                "pasantia",
+                "temporal"
+            ],
+            "modalidad": "remoto",
+            "nivel": "mid"
+        }
+    },
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac33",
+        "titulo": "Desarrollador FullStack",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "düsseldorf",
+        "descripcion": "🇩🇪️Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimiendos en react, node, javascript y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "react",
+                "node",
+                "javascript"
+            ],
+            "skills": [
+                "trabajoenequipo",
+                "resoluciondeproblemas",
+                "pensamientocritico",
+                "gestiondeltiempo"
+            ],
+            "job_type": [
+                "tiempocompleto",
+                "tiempocompleto"
+            ],
+            "modalidad": "remoto",
+            "nivel": "mid"
+        }
+    },
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac44",
+        "titulo": "Desarrollador FullStack",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "portoalegre",
+        "descripcion": "🇧🇷️Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimiendos en Java, Kotlin y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "aws",
+                "node",
+                "javascript"
+            ],
+            "skills": [
+                "comunicacion",
+                "trabajoenequipo",
+                "liderazgo"
+            ],
+            "job_type": [
+                "tiempocompleto",
+                "contrato"
+            ],
+            "modalidad": "hibrido",
+            "nivel": "mid"
+        }
+    },
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac55",
+        "titulo": "Desarrollador pasantia (Frontend o Backend)",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "sp",
+        "descripcion": "️️️🇧🇷️Buscamos un desarrollador de aplicaciones python con experiencia en node y react. El candidato debe tener conocimiendos en Golang, postgresql y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "golang",
+                "python",
+                "react",
+                "node",
+                "postgresql"
+            ],
+            "skills": [
+                "comunicacion",
+                "trabajoenequipo",
+                "liderazgo"
+            ],
+            "job_type": [
+                "tiempoparcial",
+                "pasantia"
+            ],
+            "modalidad": "presencial",
+            "nivel": "junior"
+        }
+    },
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac00",
+        "titulo": "Arquitecto de Software",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "sp",
+        "descripcion": "🇧🇷️Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimiendos en Java, Kotlin y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "java",
+                "kotlin",
+                "android",
+                "ios"
+            ],
+            "skills": [
+                "comunicacion",
+                "trabajoenequipo",
+                "liderazgo"
+            ],
+            "job_type": [
+                "tiempocompleto",
+                "contrato"
+            ],
+            "modalidad": "hibrido",
+            "nivel": "senior"
+        }
+    },
+    {
+        "id": "8ccccc88-1e45-4888-9f1a-8c2f9a91ac11",
+        "titulo": "Desarrollador Backend",
+        "empresa": "Mibile Apps Ltd.",
+        "ubicacion": "remote",
+        "descripcion": "🇧🇷️Buscamos un desarrollador de aplicaciones móviles con experiencia en iOS y/o Android. El candidato debe tener conocimiendos en Python, Node y el desarrollo de interfaces de usuario.",
+        "data": {
+            "technology": [
+                "react",
+                "node",
+                "python"
+            ],
+            "skills": [
+                "comunicacion",
+                "trabajoenequipo",
+                "liderazgo"
+            ],
+            "job_type": [
+                "contrato"
+            ],
+            "modalidad": "hibrido",
+            "nivel": "senior"
+        }
+    },
+    {
+        "id": "7a4d1d8b-1e45-4d8c-9f1a-8c2f9a91a400",
+        "titulo": "Desarrollador de Software Senior",
+        "empresa": "Tech Solutions Inc.",
+        "ubicacion": "remoto",
+        "descripcion": "Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.",
+        "data": {
+            "technology": [
+                "java",
+                "react",
+                "node",
+                "javascript"
+            ],
+            "skills": [
+                "comunicacion",
+                "trabajoenequipo",
+                "resoluciondeproblemas",
+                "adaptabilidad",
+                "pensamientocritico",
+                "gestiondeltiempo",
+                "liderazgo"
+            ],
+            "job_type": [
+                "contrato"
+            ],
+            "modalidad": "remoto",
+            "nivel": "senior"
+        }
+    },
+    {
+        "id": "7a4d1d8b-1e45-4d8c-9f1a-8c2f9a91a111",
+        "titulo": "Desarrollador de Software Senior",
+        "empresa": "Tech Solutions Inc.",
+        "ubicacion": "cdmx",
+        "descripcion": "🇲🇽️Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.",
+        "data": {
+            "technology": [
+                "react",
+                "node",
+                "javascript"
+            ],
+            "skills": "pensamientocritico",
+            "job_type": [
+                "tiempocompleto",
+                "contrato"
+            ],
+            "modalidad": "presencial",
+            "nivel": "senior"
+        }
+    },
+    {
+        "id": "7a4d1d8b-1e45-4d8c-9f1a-8c2f9a91a222",
+        "titulo": "Desarrollador de Software Senior",
+        "empresa": "Tech Solutions Inc.",
+        "ubicacion": "Remoto",
+        "descripcion": "Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.",
+        "data": {
+            "technology": [
+                "react",
+                "node",
+                "javascript"
+            ],
+            "skills": [
+                "comunicacion",
+                "trabajoenequipo",
+                "resoluciondeproblemas",
+                "adaptabilidad",
+                "pensamientocritico",
+                "gestiondeltiempo",
+                "liderazgo"
+            ],
+            "job_type": [
+                "tiempocompleto",
+                "contrato"
+            ],
+            "modalidad": "remoto",
+            "nivel": "senior"
+        }
+    },
+    {
+        "id": "7a4d1d8b-1e45-4d8c-9f1a-8c2f9a91a333",
+        "titulo": "Desarrollador de Software Senior",
+        "empresa": "Tech Solutions Inc.",
+        "ubicacion": "monterey",
+        "descripcion": "🇲🇽️Buscamos un ingeniero de software con experiencia en desarrollo web y conocimientos en JavaScript, React y Node.js. El candidato ideal debe ser capaz de trabajar en equipo y tener buenas habilidades de comunicación.",
+        "data": {
+            "technology": [
+                "react",
+                "node",
+                "javascript"
+            ],
+            "skills": "pensamientocritico",
+            "job_type": [
+                "tiempocompleto",
+                "contrato"
+            ],
+            "modalidad": "hibrido",
+            "nivel": "senior"
+        }
+    }
+]

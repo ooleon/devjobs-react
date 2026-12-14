@@ -1,0 +1,35 @@
+//console.log(ofertas[0])
+
+
+function JobCard(props) {
+    const arrayIndex = props.arrayIndex;
+    const job = props.preFetchEmpleos[arrayIndex];
+    const { titulo, empresa, descripcion, ubicacion, salary, data } = job;
+
+    return (
+        <>
+            <article className="job-card">
+                <header className="job-card-header">
+                    <h3 className="job-title">{job.titulo}</h3>
+                    <p className="job-company">{job.empresa}</p>
+                </header>
+                <div className="job-card-body">
+                    <p className="job-description">{job.descripcion}</p>
+                    <p className="job-location">📍 {job.ubicacion}</p>
+                    <p className="job-data">💰 {job.salary}  Level: {job.data.nivel} | Location: {job.data.modalidad}  |  Stack: {job.data.technology}  | {job.data.nivel} </p>
+                </div>
+                <footer className="job-card-footer">
+                    <button className="buton-apply-job" id="botonimportante1">Aplicar</button>
+                    <span className="job-id"> <strong>Id:</strong>{
+                        job.id
+                    /*job.tags.join(', ')*/}</span>
+                </footer>
+            </article>
+
+        </>
+    )
+}
+
+
+
+export default JobCard
