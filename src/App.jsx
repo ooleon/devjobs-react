@@ -7,6 +7,14 @@ import Pagination from './components/Pagination.jsx'
 import SearchFormSection from './components/SearchFormSection.jsx'
 
 function App() {
+  const [currentPage, setCurrentPage] = useState(1)
+  const TotalPages = 4
+  const handlePageChange = (page = 2) => {
+    console.log('pagina actual: ', page)
+	setCurrentPage(page)
+    return page
+  }
+
 
   return (
     <>
@@ -18,11 +26,15 @@ function App() {
 
         <JobsListing></JobsListing>
 
-        <Pagination></Pagination>
+        <Pagination
+          paginaActual={currentPage}
+          paginasTotales={TotalPages}
+          onPageChange={handlePageChange}>
+        </Pagination>
 
       </main>
 
-      <Footer/>
+      <Footer />
 
     </>
   )
