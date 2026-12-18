@@ -11,7 +11,7 @@ function App() {
   const TotalPages = 4
   const handlePageChange = (page = 2) => {
     console.log('pagina actual: ', page)
-	setCurrentPage(page)
+    setCurrentPage(page)
     return page
   }
 
@@ -34,7 +34,7 @@ function App() {
 
       </main>
 
-      <Footer />
+      <Footer/>
 
     </>
   )

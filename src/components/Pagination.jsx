@@ -35,10 +35,10 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
   }
 
   const styleLinkLeft = {
-    opacity: paginaActual === 1 ? 0.5 : 1,
-    cursor: paginaActual === 1 ? 'not-allowed' : 'pointer'
+    opacity: esPrimeraPagina ? 0.5 : 1,
+    cursor: esPrimeraPagina ? 'not-allowed' : 'pointer'
 
-    /*
+/*
     opacity: paginaActual === 1 ? 0.5 : 1,
     cursor: paginaActual === 1 ? 'not-allowed' : 'pointer',
 */
