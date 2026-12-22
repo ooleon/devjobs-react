@@ -1,4 +1,5 @@
 export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPageChange }) {
+  console.log('🟢 Pagination renderizado', { paginaActual, timestamp: new Date().toLocaleTimeString() })
 
   if (!onPageChange || typeof onPageChange !== 'function') {
     console.warn('onPageChange debe ser una funcion')
@@ -38,16 +39,26 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
     opacity: esPrimeraPagina ? 0.5 : 1,
     cursor: esPrimeraPagina ? 'not-allowed' : 'pointer'
 
-/*
-    opacity: paginaActual === 1 ? 0.5 : 1,
-    cursor: paginaActual === 1 ? 'not-allowed' : 'pointer',
-*/
+    /*
+        opacity: paginaActual === 1 ? 0.5 : 1,
+        cursor: paginaActual === 1 ? 'not-allowed' : 'pointer',
+    */
   }
   const styleLinkRight = {
     opacity: esUltimaPagina === true ? 0.5 : 1,
     cursor: esUltimaPagina === true ? 'not-allowed' : 'pointer'
   }
 
+  /* calcular chucks de paginas */
+  const divColorPag = 3
+  const StyleColorPag = (page) => {
+    const tercio1 = 3
+    const tercio2 = 6
+    let i1 = Math.round(paginasTotales / tercio1)
+    if (true) { }
+    console.log(paginasTotales / page, page)
+    return i1
+  }
 
 
 
@@ -79,7 +90,7 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
                 onClick={(event) => handleChangePage(event, page)}
 
               >
-                <span>{page}</span>
+                <span>{page}{/*StyleColorPag(page)*/}</span>
 
               </a>
             )
@@ -96,6 +107,7 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
             <path d="M9 6l6 6l-6 6" />
           </svg>
         </a>
+
       </nav>
 
 

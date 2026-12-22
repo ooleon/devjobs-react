@@ -8,7 +8,11 @@ import SearchFormSection from './components/SearchFormSection.jsx'
 
 function App() {
   const [currentPage, setCurrentPage] = useState(1)
-  const TotalPages = 4
+
+  console.log('🔵 App renderizado currentPage', {
+    currentPage, timestamp: new Date().toLocaleTimeString()
+  })
+  const TotalPages = 10
   const handlePageChange = (page = 2) => {
     console.log('pagina actual: ', page)
     setCurrentPage(page)
@@ -24,7 +28,7 @@ function App() {
 
         <SearchFormSection></SearchFormSection>
 
-        <JobsListing></JobsListing>
+        <JobsListing page={currentPage}></JobsListing>
 
         <Pagination
           paginaActual={currentPage}
@@ -34,7 +38,7 @@ function App() {
 
       </main>
 
-      <Footer/>
+      <Footer />
 
     </>
   )
