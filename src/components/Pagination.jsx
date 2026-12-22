@@ -87,7 +87,9 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
                 key={page}
                 id={'pageId' + page}
                 className={paginaActual === page ? 'is-active' : ''}
-                onClick={(event) => handleChangePage(event, page)}
+                /*  onClick={(event) => handleChangePage(event, page)}  */
+                onClick={() => onPageChange(page)}
+
 
               >
                 <span>{page}{/*StyleColorPag(page)*/}</span>

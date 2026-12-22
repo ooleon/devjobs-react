@@ -33,7 +33,9 @@ function App() {
         <Pagination
           paginaActual={currentPage}
           paginasTotales={TotalPages}
-          onPageChange={handlePageChange}>
+          /*  patron fundamental de React Stage > Props > Callback > Actualizacion
+              simplificado directamente el set en el evento de cambio  */
+          onPageChange={setCurrentPage}>
         </Pagination>
 
       </main>
