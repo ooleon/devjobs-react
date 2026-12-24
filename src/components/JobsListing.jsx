@@ -1,16 +1,16 @@
 import JobCard from './JobCard.jsx'
-import jobsData from '../data/ofertas.json'
 import { preFetchEmpleos, ofertas } from '../js/fetchEmpleos.js'
 //import '../js/devjobs-elements.js'
 
 
-function JobsListing({ page }) {
+function JobsListing({ page, jobsDataFrame = null }) {
     return (
         <>
             <section className="jobs-listing">
                 {
-                    jobsData.map((job) => (
-                        <JobCard job={job} />
+                    jobsDataFrame.map((job) => (
+                        <JobCard job={job} key={job.id}
+                />
                     ))
                 }
 
