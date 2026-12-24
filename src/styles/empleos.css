@@ -30,6 +30,8 @@ evitar "!important" da problemas.
 
     --titulo-principal-bg: #143a58;
     --background: #142d42;
+    --btn-bg-0: #14593c;
+    --btn-bg-1: #08293c;
     --card-bg: #143a58;
     --svgcolor: #0a3d66;
     --fuxiaEstridenteColor: #8044aa;
@@ -420,14 +422,53 @@ cuando tenga espacio suficiente. Esto es útil cuando se ve en dispositivos muy 
 
 }
 
+
 .buton-apply-job {
-    background-color: var(--card-bg);
+    background-color: var(--btn-bg-1);
     color: var(--ftcolor);
     border-radius: 2.5rem 0.5rem 1.5rem 0.5rem;
     padding: 1rem;
     margin-bottom: 16px;
     /*     box-shadow: 3px 3px 3px 1px var(--fuxiaEstridenteColor); */
     box-shadow: var(--sombraPredeterminada) var(--fuxiaEstridenteColor);
+
+    svg {
+        color: var(--ftcolor);
+        width: 24px;
+        height: 24px;
+    }
+
+    &:hover,
+    &:focus {
+        background-color: var(--primary-hover);
+        outline: 2px solid var(--primary-light);
+        outline-offset: 1px;
+    }
+
+    &:active {
+        transform: scale(0.8);
+        background-color: var(--primary-light);
+    }
+
+    &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        pointer-events: none;
+        border-radius: 0rem 1rem 0rem 1rem;
+        box-shadow: 0 0;
+    }
+
+}
+
+.button-applied-job {
+    background-color: var(--btn-bg-0);
+    color: var(--ftcolor);
+    border-radius: 2.5rem 0.5rem 1.5rem 0.5rem;
+    padding: 1rem;
+    margin-bottom: 16px;
+    /*     box-shadow: 3px 3px 3px 1px var(--fuxiaEstridenteColor); */
+    /*box-shadow: var(--sombraPredeterminada) var(--fuxiaEstridenteColor); */
+    box-shadow: var(--sombraPredeterminada) var(--primary-hover);
 
     svg {
         color: var(--ftcolor);

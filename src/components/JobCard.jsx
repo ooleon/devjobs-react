@@ -1,7 +1,11 @@
+import { useState } from 'react'
 
-
-function JobCard({job}) {
+function JobCard({ job }) {
     const { titulo, empresa, descripcion, ubicacion, salary, data } = job;
+    const {isApplied, setIsApplied} = useState(false)
+
+    const buttonClasses = isApplied ? 'button-applied-job is-applied' : 'buton-apply-job'
+    const buttonText = isApplied ? 'Aplicado' : 'Aplicar'
 
     return (
         <>
@@ -28,11 +32,11 @@ function JobCard({job}) {
                 <div className="job-card-footer"
                     style={{
                         display: "flow",
-
                     }}
                 >
-                    <button className="buton-apply-job"
-                        id="botonimportante1">Aplicar
+                    <button className={buttonClasses}
+                        id="botonimportante1"
+                        >{buttonText}                        
                     </button>
                     <span className="job-id" style={{ fontSize: '10px' }}>
                         <strong>Id:</strong>{job.id}
