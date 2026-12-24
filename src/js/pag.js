@@ -7,6 +7,7 @@ let hash = {}
 
 console.log(pages)
 console.log('map:')
+/*
 pages.map(
     (page, n, a) => {
         console.log('   page:', page)
@@ -18,7 +19,7 @@ pages.map(
 
 )
 console.log('pages: ', pages)
-
+*/
 console.log('paginasTotales', paginasTotales, 'chuncks', chuncks)
 
 

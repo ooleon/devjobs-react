@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import './styles/App.css'
+import jobsData from './data/ofertas.json'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
 import JobsListing from './components/JobsListing.jsx'
@@ -12,9 +13,19 @@ function App() {
   console.log('🔵 App renderizado currentPage', {
     currentPage, timestamp: new Date().toLocaleTimeString()
   })
-  const TotalPages = 10
+
+  const RESULTS_PER_PAGE = 5
+
+  const TotalPages = Math.ceil(
+    jobsData.length / RESULTS_PER_PAGE
+  )
+  const resultPaginatedJobsData = jobsData.slice(
+    (currentPage - 1) * RESULTS_PER_PAGE,
+    currentPage * RESULTS_PER_PAGE
+  )
+
+
   const handlePageChange = (page = 2) => {
-    console.log('pagina actual: ', page)
     setCurrentPage(page)
     return page
   }
@@ -28,7 +39,7 @@ function App() {
 
         <SearchFormSection></SearchFormSection>
 
-        <JobsListing page={currentPage}></JobsListing>
+        <JobsListing page={currentPage} jobsDataFrame={jobsData}></JobsListing>
 
         <Pagination
           paginaActual={currentPage}
