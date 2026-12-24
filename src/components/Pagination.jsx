@@ -1,5 +1,6 @@
 export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPageChange }) {
-  console.log('🟢 Pagination renderizado', { paginaActual, timestamp: new Date().toLocaleTimeString() })
+
+//  console.log('🟢 Pagination renderizado', { paginaActual, timestamp: new Date().toLocaleTimeString() })
 
   if (!onPageChange || typeof onPageChange !== 'function') {
     console.warn('onPageChange debe ser una funcion')
@@ -8,7 +9,7 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
   }
 
   //Generar un array de paginas a mostrar.
-  const pages = Array.from({ length: paginasTotales }, (_, i) => i + 1)
+  const pages = Array.from({ length: paginasTotales }, (_, i) => (i + 1))
 
   const esPrimeraPagina = paginaActual === 1
   const esUltimaPagina = paginaActual === paginasTotales
@@ -22,7 +23,6 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
 
   const handleChangePage = (event, page) => {
     event.preventDefault()
-    console.log('handleChangePage', page)
     if (page !== paginaActual) {
       onPageChange(page)
     }
@@ -82,7 +82,7 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
           paginas, chunks, segmentos, etc
           */
           pages.map(
-            page => (
+            (page) => (
               <a href="#"
                 key={page}
                 id={'pageId' + page}
