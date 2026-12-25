@@ -1,0 +1,92 @@
+:root {
+    --primary: #3b4550;
+    --primary-dark: #0a3d66;
+    --primary-hover: #0d5ba8;
+    --primary-light: #09f;
+    --text-primary: #ffffff;
+    --text-secondary: #cbd5e1;
+    --border: rgba(255, 255, 255, 0.1);
+    --shadow: rgba(0, 0, 0, 0.3);
+    --input-bg: #1e293b;
+    --hsla-example: hsla(210, 100%, 56%, 1);
+
+    --titulo-principal-bg: #143a58;
+    --background: #142d42;
+    --btn-bg-0: #14593c;
+    --btn-bg-1: #08293c;
+    --card-bg: #143a58;
+    --svgcolor: #0a3d66;
+    --fuxiaEstridenteColor: #8044aa;
+    --activoSecundario: #eecc00;
+    --sombraPredeterminada: 3px 5px 10px .5px;
+    /* fuxia estridente
+    --svgcolor: #8044aa;
+    */
+    --button-bg: #1e4a6b;
+    --ftcolor: #d4f0ec;
+    --ftcolor-muted: #8399a8;
+    --ftcolor2: rgb(60, 0, 70);
+
+}
+
+.paginationIsActiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    text-decoration: none;
+    color: var(--primary-light);
+    border-radius: 0.375rem;
+    transition: all 0.3s;
+    background-color: var(--primary-light);
+
+    &:hover,
+    &:focus {
+        background-color: #fff;
+    }
+
+    &:active {
+        transform: scale(0.9);
+    }
+
+    &.is-active {
+        background-color: var(--primary-light);
+        color: white;
+        pointer-events: none;
+    }
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-block: 2rem;
+
+    a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 2.5rem;
+        height: 2.5rem;
+        text-decoration: none;
+        color: var(--text-muted);
+        border-radius: 0.375rem;
+        transition: all 0.3s;
+
+        &:hover,
+        &:focus {
+            background-color: #fff;
+        }
+
+        &:active {
+            transform: scale(0.9);
+        }
+
+        &.is-active {
+            background-color: var(--primary-light);
+            color: white;
+            pointer-events: none;
+        }
+    }
+}

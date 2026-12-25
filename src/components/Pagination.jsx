@@ -1,3 +1,4 @@
+import style from '../components/Pagination.module.css'
 export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPageChange }) {
 
 //  console.log('🟢 Pagination renderizado', { paginaActual, timestamp: new Date().toLocaleTimeString() })
@@ -64,7 +65,7 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
 
   return (
     <>
-      <nav className="pagination">
+      <nav className={style.pagination}>
         <a href="#" style={styleLinkLeft}
           onClick={handlePrevClick}
         >
@@ -86,7 +87,7 @@ export default function Pagination({ paginaActual = 2, paginasTotales = 4, onPag
               <a href="#"
                 key={page}
                 id={'pageId' + page}
-                className={paginaActual === page ? 'is-active' : ''}
+                className={paginaActual === page ? style.paginationIsActiv : ''}
                 /*  onClick={(event) => handleChangePage(event, page)}  */
                 onClick={() => onPageChange(page)}
 
