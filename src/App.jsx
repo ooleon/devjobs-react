@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import './styles/App.css'
 import jobsData from './data/ofertas.json'
 import Header from './components/Header.jsx'
 import Footer from './components/Footer.jsx'
@@ -39,7 +38,7 @@ function App() {
 
         <SearchFormSection></SearchFormSection>
 
-        <JobsListing page={currentPage} jobsDataFrame={jobsData}></JobsListing>
+        <JobsListing page={currentPage} jobsDataFrame={resultPaginatedJobsData}></JobsListing>
 
         <Pagination
           paginaActual={currentPage}
