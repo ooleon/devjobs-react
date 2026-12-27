@@ -1,38 +1,84 @@
+import { useState, useId } from 'react'
 
 
-function SearchFormSection() {
-    return (
-        <>
-        <section className="job-search" width="300">
-          <div id="semiTitulo">
-            <h1>Encuentra tu proximo empleo</h1>
-            <p>Explora miles de oportunidades en el sector tecnologico.</p>
-          </div>
+function SearchFormSection({ onSearch = null, onTextChange = null }) {
 
-          <form role="search" action="">
-            <div>
+  const nameTextSearch = useId()
+  const nameTextMensaje = useId()
+  const nameTechonology = useId()
+  const nameModalidad = useId()
+  const nameExperience = useId()
+  const nameLocation = useId()
+  const nameSkills = useId()
+  const nameJobType = useId()
 
-              <div className="search-bar">
+  const idTextSearch = useId()
+  const idTextMensaje = useId()
+  const idTechonology = useId()
+  const idModalidad = useId()
+  const idExperience = useId()
+  const idLocation = useId()
+  const idSkills = useId()
+  const idJobType = useId()
 
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" strokeWidth="2" strok-linecap="round" strokeLinejoin="round"
-                  className="icon icon-tabler icons-tabler-outline icon-tabler-search">
-                  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
-                  <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
-                  <path d="M21 21l-6 -6" />
-                </svg>
+  const handleSubmit = (event) => {
+    event.preventDefault()
 
-                <input required id="empleos-search-input" type="text"
-                  placeholder="Buscar empleos por titulo, habilidades o empresas"
-                />
-                <button id="btnBuscar" type="submit">
-                  <svg width="24" height="24" version="1.1" id="cog20_new" xmlns="http://www.w3.org/2000/svg"
-                    xmlnsXlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 96 96"
-                    enableBackground="new 0 0 96 96" xmlSpace="preserve">
+    const formData = new FormData(event.target)
+    const filtters = {
+      textSearch: formData.get(nameTextSearch),
+      techonology: formData.getAll(nameTechonology),
+      modalidad: formData.get(nameModalidad),
+      experience: formData.get(nameExperience),
+      location: formData.get(nameLocation),
+      skills: formData.get(nameSkills),
+      jobType: formData.get(nameJobType)
+    }
+
+    onSearch(filtters)
+  }
+
+  const handleTextChange = (event) => {
+    event.preventDefault()
+    const text = event.target.value
+    onTextChange(text)
+  }
+
+  return (
+    <>
+      <section className="job-search" width="300">
+        <div id="semiTitulo">
+          <h1>Encuentra tu proximo empleo</h1>
+          <p>Explora miles de oportunidades en el sector tecnologico.</p>
+        </div>
+
+        <form role='search' action='' id='formJobs'
+          onSubmit={handleSubmit}
+        >
+          <div>
+
+            <div className="search-bar">
+
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" strokeWidth="2" strok-linecap="round" strokeLinejoin="round"
+                className="icon icon-tabler icons-tabler-outline icon-tabler-search">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                <path d="M21 21l-6 -6" />
+              </svg>
+
+              <input id={idTextSearch} name={nameTextSearch} type="text"
+                placeholder="Buscar empleos por titulo, habilidades o empresas"
+                onChange={handleTextChange}
+              />
+              <button id="btnBuscar" type="submit">
+                <svg width="24" height="24" version="1.1" id="cog20_new" xmlns="http://www.w3.org/2000/svg"
+                  xmlnsXlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 96 96"
+                  enableBackground="new 0 0 96 96" xmlSpace="preserve">
 
 
-                    <path className="spinning-cog4431" fill="currentColor"
-                      d="M44.152,5.942l7.698,0c0.772,1.692,1.379,4.604,1.96,8.603c0.115,0.76,0.224,1.578,0.318,2.404
+                  <path className="spinning-cog4431" fill="currentColor"
+                    d="M44.152,5.942l7.698,0c0.772,1.692,1.379,4.604,1.96,8.603c0.115,0.76,0.224,1.578,0.318,2.404
                             c3.144,0.634,6.116,1.745,8.842,3.261c0.596-0.565,1.197-1.123,1.765-1.638c2.979-2.678,5.462-4.596,7.112-5.386l5.848,4.82
                             c-0.481,1.796-1.972,4.712-4.05,8.153c-0.409,0.662-0.845,1.367-1.299,2.07c1.956,2.476,3.533,5.255,4.691,8.248
                             c0.828-0.033,1.647-0.078,2.417-0.093c1.169-0.033,2.294-0.054,3.345-0.054c2.519,0,4.61,0.117,5.858,0.455l1.354,7.694
@@ -68,131 +114,131 @@ function SearchFormSection() {
                             c2.115-3.614,3.419-6.392,3.975-8.466c0.609-2.271-0.164-4.688-1.979-6.184l-5.848-4.82c-1.096-0.903-2.45-1.37-3.817-1.37
                             c-0.88,0-1.765,0.193-2.59,0.588c-1.247,0.597-3.332,1.79-7.345,5.285c-0.787-0.321-1.585-0.614-2.392-0.88
                             c-0.654-4.137-1.332-6.802-2.212-8.729c-0.976-2.137-3.108-3.508-5.458-3.508L44.152-0.058L44.152-0.058z" />
-                    <path fill="currentColor"
-                      d="M48.001,36C54.618,36,60,41.383,60,48c0,6.616-5.382,11.999-11.999,11.999S36,54.616,36,48
+                  <path fill="currentColor"
+                    d="M48.001,36C54.618,36,60,41.383,60,48c0,6.616-5.382,11.999-11.999,11.999S36,54.616,36,48
                     C36,41.383,41.384,36,48.001,36 M48,30c-9.94,0-18,8.059-18,18c0,9.94,8.06,18,18,18s18-8.06,18-18C66,38.059,57.94,30,48,30L48,30z" />
 
-                  </svg>
+                </svg>
 
 
-                </button>
+              </button>
 
-                <p id="mensaje-filtro"
+              <p id={idTextMensaje} name={nameTextMensaje}
 
-                >
-                  <style></style>
+              >
+                <style></style>
 
-                </p>
+              </p>
 
-                <div className="search-filtters">
-                  <select id="techonology" multiple name="techonology" size="1">
-                    <option value="">Todas las techonologías</option>
+              <div className="search-filtters">
+                <select id={idTechonology} multiple name={nameTechonology} size="1">
+                  <option value="">Todas las techonologías</option>
 
-                    <optgroup label="Backend">
-                      <option value="java">Java</option>
-                      <option value="kotlin">Kotlin</option>
-                      <option value="golang">GoLang</option>
-                      <option value="rust">Rust</option>
-                      <option value="python">Python</option>
-                      <option value="astro">Astro</option>
-                      <option value="csharp">C# - Csharp</option>
-                      <option value="node">Node.js</option>
-                      <option value="php">PHP</option>
-                    </optgroup>
-                    <optgroup label="Base de datos">
-                      <option value="mssql">MsSQL</option>
-                      <option value="mysql">MySQL</option>
-                      <option value="mongodb">MongoDB</option>
-                      <option value="postgresql">PostgreSQL</option>
-                    </optgroup>
-                    <optgroup label="Cloud">
-                      <option value="docker">Docker</option>
-                      <option value="aws">AWS</option>
-                      <option value="gcp">GCP</option>
-                      <option value="azure">Azure</option>
-                      <option value="ibm">IBM</option>
-                      <option value="oracle">Oracle</option>
-                      <option value="vercel">Vercel</option>
-                    </optgroup>
-                    <optgroup label="Frontend">
-                      <option value="html">HTML</option>
-                      <option value="css">CSS</option>
-                      <option value="javascript">JavaScript</option>
-                      <option value="vue">Vue</option>
-                      <option value="react">React</option>
-                      <option value="angural">Angural</option>
-                    </optgroup>
+                  <optgroup label="Backend">
+                    <option value="java">Java</option>
+                    <option value="kotlin">Kotlin</option>
+                    <option value="golang">GoLang</option>
+                    <option value="rust">Rust</option>
+                    <option value="python">Python</option>
+                    <option value="astro">Astro</option>
+                    <option value="csharp">C# - Csharp</option>
+                    <option value="node">Node.js</option>
+                    <option value="php">PHP</option>
+                  </optgroup>
+                  <optgroup label="Base de datos">
+                    <option value="mssql">MsSQL</option>
+                    <option value="mysql">MySQL</option>
+                    <option value="mongodb">MongoDB</option>
+                    <option value="postgresql">PostgreSQL</option>
+                  </optgroup>
+                  <optgroup label="Cloud">
+                    <option value="docker">Docker</option>
+                    <option value="aws">AWS</option>
+                    <option value="gcp">GCP</option>
+                    <option value="azure">Azure</option>
+                    <option value="ibm">IBM</option>
+                    <option value="oracle">Oracle</option>
+                    <option value="vercel">Vercel</option>
+                  </optgroup>
+                  <optgroup label="Frontend">
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                    <option value="vue">Vue</option>
+                    <option value="react">React</option>
+                    <option value="angural">Angural</option>
+                  </optgroup>
 
-                  </select>
-                  <select name="modo" id="modalidad">
-                    <option value="">Todas las modalidades</option>
-                    <option value="remoto">Remoto</option>
-                    <option value="hibrido">Hibrido</option>
-                    <option value="presencial">Presencial</option>
-                  </select>
-                  <select name="experience" id="experience">
-                    <option value="">Todas las opciones</option>
-                    <option value="junior">Junior</option>
-                    <option value="mid">Mid</option>
-                    <option value="senior">Senior</option>
-                    <option value="especialista">Especialista</option>
-                    <option value="lead">Lead</option>
-                    <option value="coordinador">Coordinador</option>
-                    <option value="gerente">Gerente</option>
-                    <option value="directivo">Directivo</option>
-                    <hr />
-                    <option value="practicas">Practicas</option>
-                    <option value="freelance">Freelance</option>
+                </select>
+                <select name={nameModalidad} id="modalidad"  >
+                  <option value="">Todas las modalidades</option>
+                  <option value="remoto">Remoto</option>
+                  <option value="hibrido">Hibrido</option>
+                  <option value="presencial">Presencial</option>
+                </select>
+                <select name={nameExperience} id="experience">
+                  <option value="">Todas las opciones</option>
+                  <option value="junior">Junior</option>
+                  <option value="mid">Mid</option>
+                  <option value="senior">Senior</option>
+                  <option value="especialista">Especialista</option>
+                  <option value="lead">Lead</option>
+                  <option value="coordinador">Coordinador</option>
+                  <option value="gerente">Gerente</option>
+                  <option value="directivo">Directivo</option>
+                  <hr />
+                  <option value="practicas">Practicas</option>
+                  <option value="freelance">Freelance</option>
 
-                  </select>
-                  <select name="location" id="location">
-                    <option value="">Todas las Ciudades</option>
-                    <option value="remote">🌍 Remoto</option>
-                    <optgroup label="🇪🇸️España"></optgroup>
-                    <option value="madrid">Madrid</option>
-                    <option value="barcelona">Barcelona</option>
-                    <option value="valencia">Valencia</option>
-                    <optgroup label="🇲🇽️México"></optgroup>
-                    <option value="cdmx">CDMX</option>
-                    <option value="monterey">Mmonterey</option>
-                    <option value="guadalajara">Guadalajara</option>
-                    <optgroup label="🇩🇪️Alemania"></optgroup>
-                    <option value="caracas">Caracas</option>
-                    <option value="berlin">Tijuana</option>
-                    <option value="düsseldorf">Tijuana</option>
-                    <optgroup label="🇧🇷️Brasil"></optgroup>
-                    <option value="sp">Sao Paulo</option>
-                    <option value="portoalegre">Porto Alegre</option>
-                  </select>
+                </select>
+                <select name={nameLocation} id="location">
+                  <option value="">Todas las Ciudades</option>
+                  <option value="remote">🌍 Remote</option>
+                  <optgroup label="🇪🇸️España"></optgroup>
+                  <option value="madrid">Madrid</option>
+                  <option value="barcelona">Barcelona</option>
+                  <option value="valencia">Valencia</option>
+                  <optgroup label="🇲🇽️México"></optgroup>
+                  <option value="cdmx">CDMX</option>
+                  <option value="monterey">Mmonterey</option>
+                  <option value="guadalajara">Guadalajara</option>
+                  <optgroup label="🇩🇪️Alemania"></optgroup>
+                  <option value="caracas">Caracas</option>
+                  <option value="berlin">Berlin</option>
+                  <option value="düsseldorf">Düsseldorf</option>
+                  <optgroup label="🇧🇷️Brasil"></optgroup>
+                  <option value="sp">Sao Paulo</option>
+                  <option value="portoalegre">Porto Alegre</option>
+                </select>
 
-                  <select name="skills" id="skills">
-                    <option value="">Todas las Habilidades</option>
-                    <option value="comunicacion">Comunicación</option>
-                    <option value="trabajoenequipo">Trabajo en equipo</option>
-                    <option value="resoluciondeproblemas">Resolución de problemas</option>
-                    <option value="adaptabilidad">Adaptabilidad</option>
-                    <option value="pensamientocritico">Pensamiento crítico</option>
-                    <option value="gestiondeltiempo">Gestión del tiempo</option>
-                    <option value="liderazgo">Liderazgo</option>
-                  </select>
-                  <select name="job_type" id="job_type">
-                    <option value="">Tipo de empleo</option>
-                    <option value="tiempocompleto">Tiempo completo</option>
-                    <option value="tiempoparcial">Tiempo parcial</option>
-                    <option value="contrato">Contrato</option>
-                    <option value="temporal">Temporal</option>
-                    <option value="pasantia">Pasantía</option>
-                  </select>
-                </div>
-
-
-
+                <select name={nameSkills} id="skills">
+                  <option value="">Todas las Habilidades</option>
+                  <option value="comunicacion">Comunicación</option>
+                  <option value="trabajoenequipo">Trabajo en equipo</option>
+                  <option value="resoluciondeproblemas">Resolución de problemas</option>
+                  <option value="adaptabilidad">Adaptabilidad</option>
+                  <option value="pensamientocritico">Pensamiento crítico</option>
+                  <option value="gestiondeltiempo">Gestión del tiempo</option>
+                  <option value="liderazgo">Liderazgo</option>
+                </select>
+                <select name={nameJobType} id="jobType">
+                  <option value="">Tipo de empleo</option>
+                  <option value="tiempocompleto">Tiempo completo</option>
+                  <option value="tiempoparcial">Tiempo parcial</option>
+                  <option value="contrato">Contrato</option>
+                  <option value="temporal">Temporal</option>
+                  <option value="pasantia">Pasantía</option>
+                </select>
               </div>
+
+
+
             </div>
-          </form>
-        </section>
-        </>
-    )
+          </div>
+        </form>
+      </section>
+    </>
+  )
 }
 
 
